@@ -1,8 +1,8 @@
 class UvcdvCapture < Formula
   desc "Lossless MiniDV capture over USB (UVC DV payload) — no FireWire needed"
   homepage "https://github.com/boris-timofeenko/uvcdv-capture"
-  url "https://github.com/boris-timofeenko/uvcdv-capture/archive/refs/tags/v1.15.0.tar.gz"
-  sha256 "86382770f03a8dd6b9b4e8249b06eeafde61f0b2a77880cfd8d7a3237129eadb"
+  url "https://github.com/boris-timofeenko/uvcdv-capture/archive/refs/tags/v1.15.1.tar.gz"
+  sha256 "f7a89942331f0444c7453f5396c42b9b19813a1d4f8c251fb2276e9660bd1427"
   license "GPL-3.0-or-later"
 
   depends_on "pkg-config" => :build
